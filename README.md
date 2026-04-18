@@ -2,7 +2,7 @@
 
 A premium, immersive 3D agency website engineered for high-performance digital experiences. This project features a cutting-edge "cyberpunk" aesthetic, interactive WebGL scenes, and a robust backend integration.
 
-![Project Preview](/public/cyber_ecommerce.png)
+![Project Preview]
 
 ## 🚀 Overview
 
